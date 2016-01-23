@@ -5,3 +5,5 @@
 * [修改缺省的文档](https://github.com/drawapp8/holastudio-extendsion/wiki/%E4%BF%AE%E6%94%B9%E7%BC%BA%E7%9C%81%E7%9A%84%E6%96%87%E6%A1%A3)
 
 * [导出其它格式](https://github.com/drawapp8/holastudio-extendsion/wiki/%E5%AF%BC%E5%87%BA%E5%85%B6%E5%AE%83%E6%A0%BC%E5%BC%8F)
+
+* [增加菜单项](https://github.com/drawapp8/holastudio-extendsion/wiki/%E5%A2%9E%E5%8A%A0%E8%8F%9C%E5%8D%95%E9%A1%B9)
