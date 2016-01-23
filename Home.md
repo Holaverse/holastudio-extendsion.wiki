@@ -1,1 +1,1 @@
-[注册自己的组件](https://github.com/drawapp8/holastudio-extendsion/wiki/%E6%B3%A8%E5%86%8C%E8%87%AA%E5%B7%B1%E7%9A%84%E7%BB%84%E4%BB%B6)
+* [注册自己的组件](https://github.com/drawapp8/holastudio-extendsion/wiki/%E6%B3%A8%E5%86%8C%E8%87%AA%E5%B7%B1%E7%9A%84%E7%BB%84%E4%BB%B6)
