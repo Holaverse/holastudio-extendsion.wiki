@@ -7,3 +7,7 @@
 * [导出其它格式](https://github.com/drawapp8/holastudio-extendsion/wiki/%E5%AF%BC%E5%87%BA%E5%85%B6%E5%AE%83%E6%A0%BC%E5%BC%8F)
 
 * [增加菜单项](https://github.com/drawapp8/holastudio-extendsion/wiki/%E5%A2%9E%E5%8A%A0%E8%8F%9C%E5%8D%95%E9%A1%B9)
+
+* [翻译自定义功能中的文字](https://github.com/drawapp8/holastudio-extendsion/wiki/%E7%BF%BB%E8%AF%91%E8%87%AA%E5%AE%9A%E4%B9%89%E5%8A%9F%E8%83%BD%E4%B8%AD%E7%9A%84%E6%96%87%E5%AD%97)
+
+* [在Hola Studio中加载扩展模块](https://github.com/drawapp8/holastudio-extendsion/wiki/在HolaStudio中加载扩展模块)
